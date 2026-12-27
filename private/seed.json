@@ -1,0 +1,97 @@
+[
+  {
+    "id": 0,
+    "meta": {
+      "fa":{"subtitle":"مقدماتی ‌ • ‌ ۱۲ جلسه","topics":["ساخت صفحه با HTML","چیدمان با CSS","انتشار روی هاست"]},
+      "en":{"subtitle":"Beginner · 12 lessons","topics":["Build a page with HTML","Layout with CSS","Deploy to hosting"]}
+    },
+    "price": 0,
+    "title_fa": "اولین سایت شخصی من",
+    "body_fa": "ساخت یک سایت شخصی با HTML و CSS، از طراحی هدر تا انتشار نمونه‌کارها.",
+    "title_en": "My first personal website",
+    "body_en": "Build a personal site in HTML and CSS, from the header to publishing your work."
+  },
+  {
+    "id": 1,
+    "meta": {
+      "fa":{"subtitle":"متوسط ‌ • ‌ ۲۴ جلسه","topics":["رویدادها و DOM","مدیریت فهرست کارها","سبد خرید"]},
+      "en":{"subtitle":"Intermediate · 24 lessons","topics":["Events and the DOM","Manage tasks","Cart"]}
+    },
+    "price": 490000,
+    "title_fa": "جاوااسکریپت پروژه‌محور",
+    "body_fa": "در این دوره یک فهرست کارها و یک سبد خرید تعاملی می‌سازی.",
+    "title_en": "Project-based JavaScript",
+    "body_en": "Build an interactive task list and shopping cart."
+  },
+  {
+    "id": 2,
+    "meta": {
+      "fa":{"subtitle":"مقدماتی ‌ • ‌ ۱۸ جلسه","topics":["خواندن CSV","پاک‌سازی داده‌ها","رسم نمودار"]},
+      "en":{"subtitle":"Beginner · 18 lessons","topics":["Read CSV files","Clean data","Create charts"]}
+    },
+    "price": 360000,
+    "title_fa": "تحلیل داده با پایتون",
+    "body_fa": "از خواندن فایل داده تا رسم نمودار و آماده کردن گزارش.",
+    "title_en": "Data analysis with Python",
+    "body_en": "Read a dataset, create charts and prepare a report."
+  },
+  {
+    "id": 3,
+    "meta":{"fa":{"subtitle":"فایل طراحی"},"en":{"subtitle":"Design file"}},
+    "price": 190000,
+    "title_fa": "کیت رابط کاربری",
+    "body_fa": "اجزای قابل ویرایش برای طراحی صفحات فارسی.",
+    "title_en": "UI kit",
+    "body_en": "Editable components for Persian interfaces."
+  },
+  {
+    "id": 4,
+    "meta":{"fa":{"subtitle":"سورس HTML و CSS"},"en":{"subtitle":"HTML and CSS source"}},
+    "price": 240000,
+    "title_fa": "قالب نمونه‌کار",
+    "body_fa": "قالب واکنش‌گرای معرفی مهارت‌ها و پروژه‌ها.",
+    "title_en": "Portfolio template",
+    "body_en": "A responsive template for your skills and projects."
+  },
+  {
+    "id": 5,
+    "meta":{"fa":{"subtitle":"کتاب الکترونیکی"},"en":{"subtitle":"E-book"}},
+    "price": 90000,
+    "title_fa": "راهنمای گیت",
+    "body_fa": "راهنمای عملی مدیریت نسخه‌های پروژه.",
+    "title_en": "Git handbook",
+    "body_en": "A practical guide to version control."
+  },
+  {
+    "id": 6,
+    "price": 0,
+    "title_fa": "چطور حرکت صفحه را سبک نگه داریم؟",
+    "body_fa": "برای جابه‌جایی المان‌ها از transform به‌جای تغییر مداوم عرض و ارتفاع استفاده کن. محاسبه را تنها در فریم‌هایی انجام بده که اسکرول یا موقعیت نشانگر تغییر کرده است.",
+    "title_en": "How can you keep scrolling smooth?",
+    "body_en": "Use transform instead of repeatedly changing width and height. Recalculate only when the scroll position or pointer moves."
+  },
+  {
+    "id": 7,
+    "price": 0,
+    "title_fa": "چرا ابعاد تصویر را از قبل مشخص کنیم؟",
+    "body_fa": "وقتی مرورگر نسبت تصویر را از قبل بداند، جای آن را رزرو می‌کند و با بارگیری عکس، متن زیر آن ناگهان جابه‌جا نمی‌شود.",
+    "title_en": "Why set image dimensions in advance?",
+    "body_en": "When the browser knows the aspect ratio, it reserves the space before the image loads, keeping the text below it in place."
+  },
+  {
+    "id": 8,
+    "price": 0,
+    "title_fa": "میثم شادکام",
+    "body_fa": "اینجا تجربه‌ام از ساخت سایت‌ها و سامانه‌های واقعی را با تو به اشتراک می‌گذارم؛ از اولین خط کد تا انتشار پروژه.",
+    "title_en": "Meisam Shadkam",
+    "body_en": "I teach web development through projects I’ve built, from the first line of code to the day a site goes live."
+  },
+  {
+    "id": 9,
+    "price": 0,
+    "title_fa": "وب‌کدکس | میثم شادکام، توسعه‌دهنده و مدرس وب",
+    "body_fa": "توسعه‌دهنده و مدرس وب",
+    "title_en": "Webcodex | Meisam Shadkam · Web developer & educator",
+    "body_en": "Web developer & educator"
+  }
+]

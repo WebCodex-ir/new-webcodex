@@ -1,0 +1,14 @@
+/* The v8 layout, login and palette come from site.css. */
+/* This full-screen, non-modal dialog must scroll while the page behind it is locked. */
+#desk {overflow:auto}
+#desk .message {white-space:pre-wrap;overflow-wrap:anywhere}
+#desk .line7 code {display:block;overflow-wrap:anywhere}
+#desk textarea {resize:vertical}
+#desk .box7 a {text-decoration:underline;text-underline-offset:3px}
+#desk .box7 a:hover {color:var(--g)}
+#desk .hero7:before {pointer-events:none}
+#desk .gate form {min-width:0}
+#desk .line7 > *,#desk .flex > * {min-width:0}
+#desk .side {overscroll-behavior:contain}
+#desk .date7 {white-space:nowrap}
+#desk .quick button {min-width:0}

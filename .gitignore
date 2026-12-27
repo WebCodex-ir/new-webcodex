@@ -1,0 +1,11 @@
+/private/config.php
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.sqlite*
+*.log
+*.zip
+/public/media/*
+!/public/media/.htaccess

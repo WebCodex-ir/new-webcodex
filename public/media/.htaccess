@@ -1,0 +1,4 @@
+# Public images and previews only. No application code in this directory.
+<FilesMatch "(?i)^(?![a-z0-9_-]+\.(?:webp|png|jpe?g|avif|gif|mp4|webm)$).+">
+    Require all denied
+</FilesMatch>
